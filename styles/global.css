@@ -1,0 +1,670 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-tertiary);
+}
+
+:root {
+  --purple: #b259ff;
+  --fuschia: #ff59f9;
+  --pink: #ff598b;
+  --orange: #ff8b59;
+  --yellow: #ffcd59;
+  --lime: #e1ff59;
+  --green: #59ff91;
+  --cyan: #59fff9;
+  --navy: #6a59ff;
+  --danger: #ff5959;
+
+  --brand-light: #59b2ff;
+  --brand-mid: #3487cf;
+  --brand-dark: #1d6fb6;
+
+  --input-base: #1c1f21;
+  --input-stroke: #363b40;
+  --input-placeholder: #869198;
+
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2d3136;
+  --shape-hover: #383d42;
+
+  --text-body: #c8cdd0;
+  --text-heading: #f9f9f9;
+
+  --font-primary: "Leckerli One", cursive;
+  --font-secondary: "Baloo 2", sans-serif;
+  --font-tertiary: "Open Sans", sans-serif;
+
+  /* Font Sizes */
+  --font-size-lg: 40px;
+  --font-size-md: 28px;
+  --font-size-sm: 18px;
+  --font-size-body-md: 16px;
+  --font-size-body-sm: 14px;
+  --font-size-body-xs: 12px;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+/* Typography Classes */
+.logo {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-regular);
+  line-height: auto;
+  color: var(--pink);
+}
+
+.heading-md {
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  line-height: auto;
+}
+
+.heading-sm {
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: auto;
+}
+
+.body-md {
+  font-family: var(--font-tertiary);
+  font-size: var(--font-size-body-md);
+  font-weight: var(--font-weight-regular);
+  line-height: auto;
+}
+
+.body-md-semibold {
+  font-family: var(--font-tertiary);
+  font-size: var(--font-size-body-md);
+  font-weight: var(--font-weight-semibold);
+  line-height: auto;
+}
+
+.body-sm {
+  font-family: var(--font-tertiary);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: auto;
+}
+
+.body-sm-semibold {
+  font-family: var(--font-tertiary);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  line-height: auto;
+}
+
+.body-xs {
+  font-family: var(--font-tertiary);
+  font-size: var(--font-size-body-xs);
+  font-weight: var(--font-weight-regular);
+  line-height: auto;
+}
+
+.body-xs-semibold {
+  font-family: var(--font-tertiary);
+  font-size: var(--font-size-body-xs);
+  font-weight: var(--font-weight-semibold);
+  line-height: auto;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  height: 100%;
+  padding: 20px;
+  background-color: var(--shape-background);
+}
+
+.festivite-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.festivite-container .image-cake {
+  background-image: url("../assets/background/bolo-de-aniversario.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 400px;
+  height: 728px;
+  border-radius: 12px;
+}
+
+.festivite-container .image-cake .image-cake-content {
+  padding: 52px 52px 0 52px;
+}
+
+.festivite-container .image-cake .image-cake-content h1 {
+  font-family: var(--font-primary);
+  font-style: normal;
+  color: var(--pink);
+  margin: 16px 0px 4px;
+}
+
+.festivite-container .image-cake .image-cake-content p {
+  color: var(--text-heading);
+  font-size: var(--font-size-body-md);
+  font-weight: var(--font-weight-regular);
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--shape-body);
+  border-radius: 12px;
+  padding: 130px 130px 130px 80px;
+}
+
+.form-container h1 {
+  color: var(--text-heading);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  line-height: auto;
+}
+
+.form-container .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--text-heading);
+}
+
+.form-container .form-group label {
+  font-size: var(--font-size-body-sm);
+}
+
+.form-container .form-group span {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  gap: 12px;
+  margin-top: 42px;
+}
+
+.form-container .form-group input {
+  background-color: var(--input-base);
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid var(--input-stroke);
+  color: var(--text-heading);
+  height: 48px;
+  width: 100%;
+}
+
+.form-container .form-group .container-type-local {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-container .form-group .container-type-local span {
+  font-weight: var(--font-weight-semibold);
+  margin-top: 0px;
+}
+
+.form-container .form-group .container-type-local span:first-child {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+.form-container .form-group .tab {
+  background-color: var(--input-base);
+  border-radius: 8px;
+  padding: 4px;
+  border: 1px solid var(--input-stroke);
+  color: var(--text-heading);
+  width: 100%;
+  display: flex;
+  gap: 4px;
+  width: 100%;
+}
+
+/* Radio tab styling */
+.radio-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--shape-button);
+  border: none;
+  border-radius: 4px;
+  padding: 10px 18px;
+  color: var(--text-heading);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  line-height: auto;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.radio-tab:hover {
+  background-color: var(--shape-hover);
+}
+
+.radio-tab input[type="radio"] {
+  display: none;
+}
+
+.radio-tab input[type="radio"]:checked + .radio-tab-content {
+  color: var(--brand-light);
+}
+
+.radio-tab input[type="radio"]:checked + .radio-tab-content img {
+  filter: brightness(0) saturate(100%) invert(58%) sepia(100%) saturate(2000%)
+    hue-rotate(200deg) brightness(1.2) contrast(1.2);
+}
+
+.radio-tab-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.radio-tab-content img {
+  color: var(--brand-light);
+}
+
+.form-container .form-group textarea {
+  background-color: var(--input-base);
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid var(--input-stroke);
+  color: var(--text-heading);
+  width: 100%;
+  resize: none;
+  min-height: 136px;
+}
+
+.personalization-container {
+  margin-top: 48px;
+  font-family: var(--font-secondary);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-heading);
+}
+
+.personalization-container span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--font-size-sm);
+}
+
+.personalization-container .personalization-container-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.personalization-container .personalization-container-content span:first-child {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-body-sm);
+}
+
+.personalization-container .personalization-container-content .pallet-colors {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+/* Color selector styling */
+.color-option {
+  position: relative;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.color-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.color-circle {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--input-stroke);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.color-option:hover .color-circle {
+  transform: scale(1.1);
+  border-color: var(--text-body);
+}
+
+.color-option input[type="radio"]:checked + .color-circle {
+  border: 3px solid var(--brand-light);
+  box-shadow: 0 0 0 2px var(--shape-background);
+  transform: scale(1.05);
+}
+
+.color-option input[type="radio"]:focus + .color-circle {
+  outline: 2px solid var(--brand-light);
+  outline-offset: 2px;
+}
+
+.theme-container {
+  margin-top: 24px;
+}
+.theme-container span {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-body-sm);
+}
+
+.theme-container .theme-container-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.theme-container .theme-container-content div {
+  background-color: var(--shape-button);
+  border-radius: 8px;
+  border: 1px solid var(--input-stroke);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px 4px 8px 4px;
+}
+
+.theme-container .theme-container-content div p {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-body-sm);
+}
+
+.theme-container .theme-container-set-style-and-foto {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.theme-container .theme-container-set-style-and-foto div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.theme-container .theme-container-set-style-and-foto div label {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+.theme-container .theme-container-set-style-and-foto .switch {
+  position: relative;
+  display: inline-block;
+  width: 64px;
+  height: 32px;
+}
+
+.theme-container .theme-container-set-style-and-foto .switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.theme-container .theme-container-set-style-and-foto .switch .slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 4px;
+  bottom: 0;
+  background-color: var(--shape-button);
+  border: 1px solid var(--input-stroke);
+  border-radius: 20px;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.theme-container .theme-container-set-style-and-foto .switch .slider:before {
+  position: absolute;
+  content: "";
+  height: 24px;
+  width: 24px;
+  left: 4px;
+  /* bottom: 2px; */
+  background-color: var(--text-body);
+  border-radius: 50%;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.theme-container
+  .theme-container-set-style-and-foto
+  .switch
+  input:checked
+  + .slider {
+  background-color: var(--brand-light);
+  border-color: var(--brand-light);
+}
+
+.theme-container
+  .theme-container-set-style-and-foto
+  .switch
+  input:checked
+  + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+  background-color: white;
+}
+
+/* Photo select button styling */
+.photo-select-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--shape-button);
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  padding: 10px 16px;
+  color: var(--text-heading);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.photo-select-button:hover {
+  background-color: var(--shape-hover);
+  border-color: var(--text-body);
+}
+
+.photo-select-button img {
+  filter: brightness(0) saturate(100%) invert(58%) sepia(100%) saturate(2000%)
+    hue-rotate(200deg) brightness(1.2) contrast(1.2);
+}
+
+.file-status {
+  color: var(--text-body);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+.form-contact {
+  margin-top: 48px;
+  color: var(--text-heading);
+}
+
+.form-contact .form-contact-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-sm);
+}
+
+.form-contact .form-contact-content label {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-regular);
+  color: var(--text-body);
+}
+
+.form-contact .form-contact-content input {
+  background-color: var(--input-base);
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid var(--input-stroke);
+  color: var(--text-heading);
+  height: 48px;
+  width: 100%;
+}
+
+.form-terms-and-coditions {
+  border-top: var(--input-stroke) 1px solid;
+  margin-top: 48px;
+  padding: 40px 0px 40px;
+  color: var(--text-heading);
+}
+
+.form-terms-and-coditions .form-terms-and-coditions-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-terms-and-coditions .form-terms-and-coditions-content label {
+  display: flex;
+  gap: 12px;
+}
+
+.form-terms-and-coditions .form-terms-and-coditions-content label input {
+  width: 20px;
+  height: 20px;
+}
+
+.form-terms-and-coditions .form-terms-and-coditions-content label span {
+  color: var(--text-body);
+  font-size: var(--font-size-body-sm);
+}
+
+.form-terms-and-coditions .form-terms-and-coditions-content label span a {
+  color: var(--brand-light);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Custom checkbox styling */
+.form-terms-and-coditions .form-terms-and-coditions-content label {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.form-terms-and-coditions
+  .form-terms-and-coditions-content
+  label
+  input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.checkbox-custom {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--input-stroke);
+  border-radius: 4px;
+  background-color: var(--shape-background);
+  position: relative;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.form-terms-and-coditions
+  .form-terms-and-coditions-content
+  label:hover
+  .checkbox-custom {
+  border-color: var(--text-body);
+}
+
+.form-terms-and-coditions
+  .form-terms-and-coditions-content
+  label
+  input[type="checkbox"]:checked
+  + .checkbox-custom {
+  border-color: var(--brand-light);
+  background-color: var(--shape-background);
+}
+
+.form-terms-and-coditions
+  .form-terms-and-coditions-content
+  label
+  input[type="checkbox"]:checked
+  + .checkbox-custom::after {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--brand-light);
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.form-terms-and-coditions
+  .form-terms-and-coditions-content
+  label
+  input[type="checkbox"]:focus
+  + .checkbox-custom {
+  outline: 2px solid var(--brand-light);
+  outline-offset: 2px;
+}
+
+.form-terms-and-coditions-button {
+  display: flex;
+  justify-content: end;
+}
+
+.form-terms-and-coditions-button button {
+  background-color: var(--brand-dark);
+  color: var(--text-heading);
+  border: none;
+  padding: 13px 20px 13px 20px;
+  border-radius: 8px;
+  gap: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

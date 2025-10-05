@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Leckerli+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+  </head>
+  <body>
+    <div style="background-color: var(--shape-background)">
+      <div class="container" style="max-width: 1280px">
+        <div class="festivite-container">
+          <div class="image-cake">
+            <div class="image-cake-content">
+              <img src="./assets/icons/logo.png" alt="Festivite" />
+              <h1 class="logo">Festivite</h1>
+              <p>Crie um convite digital para o seu evento</p>
+            </div>
+          </div>
+        </div>
+        <section class="form-container">
+          <h1 class="heading-md">Crie seu convite</h1>
+
+          <form>
+            <div class="form-group">
+              <span>
+                <img
+                  src="./assets/icons/calendar.png"
+                  alt="calendar"
+                  width="24"
+                  height="24"
+                />
+                Sobre o evento
+              </span>
+
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: 12px;
+                  width: 100%;
+                  font-family: var(--font-secondary);
+                "
+              >
+                <div style="display: flex; flex-direction: column; gap: 12px">
+                  <label for="title">Título</label>
+                  <input
+                    type="text"
+                    id="title"
+                    name="title"
+                    placeholder="Nome do evento"
+                  />
+                </div>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 12px;
+                  "
+                >
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <label for="date-initial">Início</label>
+                    <input
+                      type="datetime-local"
+                      id="date-initial"
+                      name="date-initial"
+                    />
+                  </div>
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <label for="date-end">Fim</label>
+                    <input
+                      type="datetime-local"
+                      id="date-end"
+                      name="date-end"
+                    />
+                  </div>
+                </div>
+                <div class="container-type-local">
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <span>Tipo</span>
+                    <div class="tab">
+                      <label class="radio-tab">
+                        <input
+                          type="radio"
+                          name="event-type"
+                          value="presencial"
+                          checked
+                        />
+                        <span class="radio-tab-content">
+                          <img
+                            src="./assets/icons/building-2.png"
+                            alt="building"
+                            width="16"
+                            height="16"
+                          />
+                          Presencial
+                        </span>
+                      </label>
+                      <label class="radio-tab">
+                        <input type="radio" name="event-type" value="online" />
+                        <span class="radio-tab-content">
+                          <img
+                            src="./assets/icons/video.png"
+                            alt="video"
+                            width="16"
+                            height="16"
+                          />
+                          Online
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+                  <div>
+                    <div
+                      style="display: flex; flex-direction: column; gap: 12px"
+                    >
+                      <label for="local">Local</label>
+                      <input
+                        type="text"
+                        id="local"
+                        name="local"
+                        placeholder="Link do evento"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 12px">
+                  <label for="description">Descrição</label>
+                  <textarea
+                    id="description"
+                    name="description"
+                    placeholder="Descrição do evento"
+                  ></textarea>
+                </div>
+              </div>
+            </div>
+            <div class="personalization-container">
+              <span>
+                <img
+                  src="./assets/icons/paintbrush-vertical.png"
+                  alt="paintbrush"
+                  width="24"
+                  height="24"
+                />
+                Personalização
+              </span>
+              <div class="personalization-container-content">
+                <span class="title-colors"> Cor principal: </span>
+                <div class="pallet-colors">
+                  <label class="color-option" for="color-purple">
+                    <input
+                      type="radio"
+                      id="color-purple"
+                      name="main-color"
+                      value="#b259ff"
+                      checked
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #b259ff"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-fuschia">
+                    <input
+                      type="radio"
+                      id="color-fuschia"
+                      name="main-color"
+                      value="#ff59f9"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #ff59f9"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-pink">
+                    <input
+                      type="radio"
+                      id="color-pink"
+                      name="main-color"
+                      value="#ff598b"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #ff598b"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-orange">
+                    <input
+                      type="radio"
+                      id="color-orange"
+                      name="main-color"
+                      value="#ff8b59"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #ff8b59"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-yellow">
+                    <input
+                      type="radio"
+                      id="color-yellow"
+                      name="main-color"
+                      value="#ffcd59"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #ffcd59"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-lime">
+                    <input
+                      type="radio"
+                      id="color-lime"
+                      name="main-color"
+                      value="#e1ff59"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #e1ff59"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-green">
+                    <input
+                      type="radio"
+                      id="color-green"
+                      name="main-color"
+                      value="#59ff91"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #59ff91"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-cyan">
+                    <input
+                      type="radio"
+                      id="color-cyan"
+                      name="main-color"
+                      value="#59fff9"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #59fff9"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-navy">
+                    <input
+                      type="radio"
+                      id="color-navy"
+                      name="main-color"
+                      value="#6a59ff"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #6a59ff"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-blue">
+                    <input
+                      type="radio"
+                      id="color-blue"
+                      name="main-color"
+                      value="#59b2ff"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #59b2ff"
+                    ></span>
+                  </label>
+                  <label class="color-option" for="color-red">
+                    <input
+                      type="radio"
+                      id="color-red"
+                      name="main-color"
+                      value="#ff5959"
+                    />
+                    <span
+                      class="color-circle"
+                      style="background-color: #ff5959"
+                    ></span>
+                  </label>
+                </div>
+              </div>
+              <div class="theme-container">
+                <span>Tema do evento</span>
+                <div class="theme-container-content">
+                  <div>
+                    <img src="./assets/temas/Image (1).png" alt="Aniversário" />
+                    <p>Aniversário</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (2).png" alt="Infantil" />
+                    <p>Infantil</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (3).png" alt="Formatura" />
+                    <p>Formatura</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (4).png" alt="Casamento" />
+                    <p>Casamento</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (5).png" alt="Chá de bebê" />
+                    <p>Chá de bebê</p>
+                  </div>
+                  <div>
+                    <img
+                      src="./assets/temas/Image (6).png"
+                      alt="Chá de panela"
+                    />
+                    <p>Chá de panela</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (7).png" alt="Carnavel" />
+                    <p>Carnavel</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (8).png" alt="Páscoa" />
+                    <p>Páscoa</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (9).png" alt="São João" />
+                    <p>São João</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (10).png" alt="Halloween" />
+                    <p>Halloween</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (11).png" alt="Natal" />
+                    <p>Natal</p>
+                  </div>
+                  <div>
+                    <img src="./assets/temas/Image (12).png" alt="Outro" />
+                    <p>Outro</p>
+                  </div>
+                </div>
+                <div class="theme-container-set-style-and-foto">
+                  <div>
+                    <label>Estilo</label>
+                    <div
+                      style="
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+
+                        gap: 8px;
+                      "
+                    >
+                      <label class="switch">
+                        <input type="checkbox" checked />
+                        <span class="slider round"></span>
+                      </label>
+                      <span
+                        style="
+                          color: var(--text-body);
+                          font-size: var(--font-size-body-sm);
+                        "
+                        >Escuro</span
+                      >
+                    </div>
+                  </div>
+                  <div>
+                    <label>Foto de capa</label>
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 16px;
+
+                        flex-direction: row;
+                      "
+                    >
+                      <label for="foto" class="photo-select-button">
+                        <img
+                          src="./assets/icons/upload.png"
+                          alt="upload"
+                          width="16"
+                          height="16"
+                        />
+                        Selecionar
+                      </label>
+                      <input
+                        type="file"
+                        id="foto"
+                        name="foto"
+                        accept="image/*"
+                        style="display: none"
+                      />
+                      <span id="file-status" class="file-status"
+                        >Nenhum arquivo selecionado</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="form-contact">
+              <span class="form-contact-title">
+                <img
+                  src="./assets/icons/contact.png"
+                  alt="envelope"
+                  width="24"
+                  height="24"
+                />
+                Dados para contato
+              </span>
+              <div class="form-contact-content">
+                <div style="display: flex; flex-direction: column; gap: 12px">
+                  <label for="name">Nome</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Nome completo"
+                  />
+                </div>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 12px;
+                    margin-top: 16px;
+                  "
+                >
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <label for="email">Email</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="exemplo@email.com"
+                    />
+                  </div>
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <label for="phone">Telefone</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="(99) 99999-9999"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+             <div
+               class="form-terms-and-coditions"
+             >
+               <div class="form-terms-and-coditions-content">
+                 <label for="terms">
+                   <input type="checkbox" id="terms" name="terms" />
+                   <span class="checkbox-custom"></span>
+                   <span>Li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a></span>
+                 </label>
+                 <label for="email-notifications">
+                   <input type="checkbox" id="email-notifications" name="email-notifications" />
+                   <span class="checkbox-custom"></span>
+                   <span>Aceito receber atualizações e promoções por e-mail</span>
+                 </label>
+                 <label for="sms">
+                   <input type="checkbox" id="sms" name="sms" />
+                   <span class="checkbox-custom"></span>
+                   <span>Aceito receber atualizações e promoções por SMS</span>
+                 </label>
+               </div>
+             </div>
+             <div class="form-terms-and-coditions-button">
+               <button><img src="./assets/icons/ticket.png" alt="ticket" width="20" height="20">  Gerar convite</button>
+             </div>
+          </div>
+          </form>
+        </section>
+      </div>
+    </div>
+    <script>
+      // Função para lidar com a mudança de tipo de evento
+      function handleEventTypeChange() {
+        const radioButtons = document.querySelectorAll(
+          'input[name="event-type"]'
+        );
+        const localInput = document.getElementById("local");
+
+        radioButtons.forEach((radio) => {
+          radio.addEventListener("change", function () {
+            if (this.value === "presencial") {
+              localInput.placeholder = "Endereço do evento";
+            } else {
+              localInput.placeholder = "Link do evento";
+            }
+          });
+        });
+      }
+
+      // Função para lidar com a seleção de cor
+      function handleColorSelection() {
+        const colorRadios = document.querySelectorAll(
+          'input[name="main-color"]'
+        );
+
+        colorRadios.forEach((radio) => {
+          radio.addEventListener("change", function () {
+            console.log("Cor selecionada:", this.value);
+            // Aqui você pode adicionar lógica para aplicar a cor selecionada
+            // Por exemplo, atualizar variáveis CSS ou aplicar estilos
+          });
+        });
+      }
+
+      // Função para lidar com o toggle switch de estilo
+      function handleStyleToggle() {
+        const styleToggle = document.querySelector(
+          '.theme-container-set-style-and-foto input[type="checkbox"]'
+        );
+
+        if (styleToggle) {
+          styleToggle.addEventListener("change", function () {
+            if (this.checked) {
+              console.log("Modo escuro ativado");
+              // Aqui você pode adicionar lógica para ativar o modo escuro
+              // Por exemplo, adicionar uma classe ao body ou alterar variáveis CSS
+            } else {
+              console.log("Modo claro ativado");
+              // Aqui você pode adicionar lógica para ativar o modo claro
+            }
+          });
+        }
+      }
+
+      // Função para lidar com a seleção de foto
+      function handlePhotoSelection() {
+        const photoInput = document.getElementById("foto");
+        const fileStatus = document.getElementById("file-status");
+
+        if (photoInput && fileStatus) {
+          photoInput.addEventListener("change", function () {
+            const file = this.files[0];
+            if (file) {
+              // Atualizar o texto de status com o nome do arquivo
+              fileStatus.textContent = file.name;
+              console.log("Arquivo selecionado:", file.name);
+              // Aqui você pode adicionar lógica para processar o arquivo
+              // Por exemplo, mostrar preview da imagem ou validar o tipo/tamanho
+            } else {
+              // Resetar para o texto padrão se nenhum arquivo for selecionado
+              fileStatus.textContent = "Nenhum arquivo selecionado";
+            }
+          });
+        }
+      }
+
+      // Função para lidar com os checkboxes personalizados
+      function handleCustomCheckboxes() {
+        const checkboxes = document.querySelectorAll('.form-terms-and-coditions input[type="checkbox"]');
+        
+        checkboxes.forEach(checkbox => {
+          checkbox.addEventListener("change", function () {
+            if (this.checked) {
+              console.log("Checkbox marcado:", this.name);
+              // Aqui você pode adicionar lógica adicional quando o checkbox for marcado
+            } else {
+              console.log("Checkbox desmarcado:", this.name);
+              // Aqui você pode adicionar lógica adicional quando o checkbox for desmarcado
+            }
+          });
+        });
+      }
+
+      // Inicializar quando a página carregar
+      document.addEventListener("DOMContentLoaded", function () {
+        handleEventTypeChange();
+        handleColorSelection();
+        handleStyleToggle();
+        handlePhotoSelection();
+        handleCustomCheckboxes();
+      });
+    </script>
+  </body>
+</html>
